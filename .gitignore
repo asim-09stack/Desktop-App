@@ -1,0 +1,14 @@
+node_modules/
+dist/
+out/
+.DS_Store
+*.log
+
+# Generated Metro/Expo web bundle
+renderer.js
+metadata.json
+
+# Generated Expo web export
+_expo/
+assets/
+favicon.ico
